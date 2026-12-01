@@ -3,7 +3,7 @@
   "created_at": "2026-11-11T09:12:25.894571+00:00",
   "currency": "USD",
   "initial_capital": 10000.0,
-  "cash": 4590.637119300843,
+  "cash": 3851.5232516860965,
   "positions": {
     "MSFT": {
       "qty": 2.0,
@@ -34,14 +34,19 @@
       "qty": 8.0,
       "avg_cost": 95.9128678627014,
       "opened_at": "2026-11-19T17:14:02.771117+00:00"
+    },
+    "SPY": {
+      "qty": 1.0,
+      "avg_cost": 739.113867614746,
+      "opened_at": "2026-12-01T17:14:44.855927+00:00"
     }
   },
   "pending_orders": [],
   "realized_pnl": -229.06745791625963,
-  "total_commissions": 11.0,
-  "total_slippage": 3.9828300399775856,
-  "api_cost_usd": 1.1229,
-  "agent_runs": 12,
+  "total_commissions": 12.0,
+  "total_slippage": 4.351702537536113,
+  "api_cost_usd": 1.2525,
+  "agent_runs": 13,
   "peak_equity": 10052.540725624083,
   "halted": false,
   "halt_reason": null,
