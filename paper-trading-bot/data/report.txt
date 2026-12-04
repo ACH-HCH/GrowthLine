@@ -1,17 +1,17 @@
 ================================================================
   REPORT SIMULAZIONE PAPER TRADING
 ================================================================
-Periodo: dal 2026-11-11 al 2026-12-03T20:17+00:00 (22 giorni, 15 giorni di borsa osservati)
+Periodo: dal 2026-11-11 al 2026-12-04T22:12+00:00 (23 giorni, 15 giorni di borsa osservati)
 Capitale iniziale: 10,000.00 USD
 
                                              BOT   BENCHMARK SPY
-Valore attuale                          9,595.76        9,713.58
-Rendimento lordo                          -4.04%          -2.86%
-Rendimento dopo costi API                 -4.06%          -2.86%
-Netto stimato se liquidassi oggi          -4.06%          -2.86%
-Max drawdown                              -4.54%          -8.96%
-Volatilità annualizzata                      n/d             n/d
-Sharpe (rf = 0)                              n/d             n/d
+Valore attuale                          9,567.71        9,579.81
+Rendimento lordo                          -4.32%          -4.20%
+Rendimento dopo costi API                 -4.34%          -4.20%
+Netto stimato se liquidassi oggi          -4.34%          -4.20%
+Max drawdown                              -4.82%          -8.96%
+Volatilità annualizzata                    9.36%          24.91%
+Sharpe (rf = 0)                            -6.05           -2.01
 
 Costi del bot
   Commissioni pagate:       14.00 USD
@@ -26,6 +26,6 @@ Operatività
 ----------------------------------------------------------------
 Valutazione
   Troppo presto per giudicare: 15 giorni di borsa su un minimo consigliato di 60 (meglio 6-12 mesi). Qualunque differenza ora è soprattutto fortuna.
-  Differenza netta bot vs benchmark: -1.19 punti percentuali (a favore del benchmark).
+  Differenza netta bot vs benchmark: -0.14 punti percentuali (a favore del benchmark).
   Stima fiscale semplificata (aliquota unica sul guadagno complessivo): chiedi conferma a un commercialista.
 ================================================================
