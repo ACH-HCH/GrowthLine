@@ -3,7 +3,7 @@
   "created_at": "2026-11-11T09:12:25.894571+00:00",
   "currency": "USD",
   "initial_capital": 10000.0,
-  "cash": 2452.8152369155887,
+  "cash": 3077.562204475403,
   "positions": {
     "MSFT": {
       "qty": 2.0,
@@ -39,19 +39,14 @@
       "qty": 2.0,
       "avg_cost": 739.8767610778808,
       "opened_at": "2026-12-01T17:14:44.855927+00:00"
-    },
-    "JPM": {
-      "qty": 2.0,
-      "avg_cost": 329.03418011474605,
-      "opened_at": "2026-12-02T15:12:28.953950+00:00"
     }
   },
   "pending_orders": [],
-  "realized_pnl": -229.06745791625963,
-  "total_commissions": 14.0,
-  "total_slippage": 5.049707542418815,
-  "api_cost_usd": 1.4785,
-  "agent_runs": 15,
+  "realized_pnl": -262.38885058593723,
+  "total_commissions": 15.0,
+  "total_slippage": 5.362737541198072,
+  "api_cost_usd": 1.5993,
+  "agent_runs": 16,
   "peak_equity": 10052.540725624083,
   "halted": false,
   "halt_reason": null,
