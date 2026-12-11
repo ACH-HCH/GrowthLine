@@ -3,13 +3,8 @@
   "created_at": "2026-11-11T09:12:25.894571+00:00",
   "currency": "USD",
   "initial_capital": 10000.0,
-  "cash": 3077.562204475403,
+  "cash": 3958.5210288772587,
   "positions": {
-    "MSFT": {
-      "qty": 2.0,
-      "avg_cost": 523.6462022705077,
-      "opened_at": "2026-11-11T17:11:18.153480+00:00"
-    },
     "V": {
       "qty": 2.0,
       "avg_cost": 423.4713897705078,
@@ -41,22 +36,12 @@
       "opened_at": "2026-12-01T17:14:44.855927+00:00"
     }
   },
-  "pending_orders": [
-    {
-      "id": "27b6d89b",
-      "ticker": "MSFT",
-      "side": "sell",
-      "qty": 2.0,
-      "reason": "Stop-loss automatico al -15.0%",
-      "source": "stop-loss",
-      "created_at": "2026-12-11T07:20:23.398752+00:00"
-    }
-  ],
-  "realized_pnl": -262.38885058593723,
-  "total_commissions": 15.0,
-  "total_slippage": 5.362737541198072,
+  "pending_orders": [],
+  "realized_pnl": -428.7224307250972,
+  "total_commissions": 16.0,
+  "total_slippage": 5.8039375534050635,
   "api_cost_usd": 1.6749,
-  "agent_runs": 17,
+  "agent_runs": 18,
   "peak_equity": 10052.540725624083,
   "halted": false,
   "halt_reason": null,
