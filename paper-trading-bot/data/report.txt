@@ -1,17 +1,17 @@
 ================================================================
   REPORT SIMULAZIONE PAPER TRADING
 ================================================================
-Periodo: dal 2026-11-11 al 2026-12-14T17:14+00:00 (33 giorni, 19 giorni di borsa osservati)
+Periodo: dal 2026-11-11 al 2026-12-15T11:43+00:00 (34 giorni, 19 giorni di borsa osservati)
 Capitale iniziale: 10,000.00 USD
 
                                              BOT   BENCHMARK SPY
-Valore attuale                          9,374.84        9,252.47
-Rendimento lordo                          -6.25%          -7.48%
-Rendimento dopo costi API                 -6.27%          -7.48%
-Netto stimato se liquidassi oggi          -6.27%          -7.48%
-Max drawdown                              -6.74%          -8.96%
-Volatilità annualizzata                    8.61%          22.09%
-Sharpe (rf = 0)                            -7.07           -3.13
+Valore attuale                          9,356.36        9,179.80
+Rendimento lordo                          -6.44%          -8.20%
+Rendimento dopo costi API                 -6.45%          -8.20%
+Netto stimato se liquidassi oggi          -6.45%          -8.20%
+Max drawdown                              -6.93%          -8.96%
+Volatilità annualizzata                    8.45%          21.73%
+Sharpe (rf = 0)                            -7.16           -3.40
 
 Costi del bot
   Commissioni pagate:       16.00 USD
@@ -26,6 +26,6 @@ Operatività
 ----------------------------------------------------------------
 Valutazione
   Troppo presto per giudicare: 19 giorni di borsa su un minimo consigliato di 60 (meglio 6-12 mesi). Qualunque differenza ora è soprattutto fortuna.
-  Differenza netta bot vs benchmark: +1.21 punti percentuali (a favore del bot).
+  Differenza netta bot vs benchmark: +1.75 punti percentuali (a favore del bot).
   Stima fiscale semplificata (aliquota unica sul guadagno complessivo): chiedi conferma a un commercialista.
 ================================================================
