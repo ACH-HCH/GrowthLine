@@ -1,17 +1,17 @@
 ================================================================
   REPORT SIMULAZIONE PAPER TRADING
 ================================================================
-Periodo: dal 2026-11-11 al 2026-12-17T17:14+00:00 (36 giorni, 22 giorni di borsa osservati)
+Periodo: dal 2026-11-11 al 2026-12-17T19:23+00:00 (36 giorni, 22 giorni di borsa osservati)
 Capitale iniziale: 10,000.00 USD
 
                                              BOT   BENCHMARK SPY
-Valore attuale                          9,334.31        9,413.54
-Rendimento lordo                          -6.66%          -5.86%
-Rendimento dopo costi API                 -6.68%          -5.86%
-Netto stimato se liquidassi oggi          -6.68%          -5.86%
+Valore attuale                          9,341.06        9,430.64
+Rendimento lordo                          -6.59%          -5.69%
+Rendimento dopo costi API                 -6.61%          -5.69%
+Netto stimato se liquidassi oggi          -6.61%          -5.69%
 Max drawdown                              -7.43%          -8.96%
-Volatilità annualizzata                    8.44%          22.95%
-Sharpe (rf = 0)                            -6.92           -2.07
+Volatilità annualizzata                    8.48%          23.16%
+Sharpe (rf = 0)                            -6.81           -1.98
 
 Costi del bot
   Commissioni pagate:       17.00 USD
@@ -26,6 +26,6 @@ Operatività
 ----------------------------------------------------------------
 Valutazione
   Troppo presto per giudicare: 22 giorni di borsa su un minimo consigliato di 60 (meglio 6-12 mesi). Qualunque differenza ora è soprattutto fortuna.
-  Differenza netta bot vs benchmark: -0.81 punti percentuali (a favore del benchmark).
+  Differenza netta bot vs benchmark: -0.91 punti percentuali (a favore del benchmark).
   Stima fiscale semplificata (aliquota unica sul guadagno complessivo): chiedi conferma a un commercialista.
 ================================================================
