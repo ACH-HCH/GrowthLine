@@ -133,3 +133,4 @@
 {"ts": "2026-12-22T21:38:30.531646+00:00", "equity": 9420.95, "cash": 4706.82, "benchmark_value": 9586.57, "api_cost_usd": 2.0662, "market_open": false}
 {"ts": "2026-12-22T23:21:34.975618+00:00", "equity": 9420.95, "cash": 4706.82, "benchmark_value": 9586.57, "api_cost_usd": 2.0662, "market_open": false}
 {"ts": "2026-12-22T23:56:53.393439+00:00", "equity": 9420.95, "cash": 4706.82, "benchmark_value": 9586.57, "api_cost_usd": 2.0662, "market_open": false}
+{"ts": "2026-12-23T17:14:41.527058+00:00", "equity": 9442.6, "cash": 4706.82, "benchmark_value": 9607.77, "api_cost_usd": 2.1279, "market_open": true}
