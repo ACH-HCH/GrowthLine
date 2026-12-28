@@ -3,7 +3,7 @@
   "created_at": "2026-11-11T09:12:25.894571+00:00",
   "currency": "USD",
   "initial_capital": 10000.0,
-  "cash": 3777.837399635315,
+  "cash": 2970.9846929550167,
   "positions": {
     "V": {
       "qty": 2.0,
@@ -34,14 +34,19 @@
       "qty": 2.0,
       "avg_cost": 464.4918897705078,
       "opened_at": "2026-12-24T17:14:30.473626+00:00"
+    },
+    "XOM": {
+      "qty": 5.0,
+      "avg_cost": 161.37054133605957,
+      "opened_at": "2026-12-28T17:14:36.802425+00:00"
     }
   },
   "pending_orders": [],
   "realized_pnl": -529.9963798522944,
-  "total_commissions": 18.0,
-  "total_slippage": 6.6425350570671355,
-  "api_cost_usd": 2.2493,
-  "agent_runs": 27,
+  "total_commissions": 19.0,
+  "total_slippage": 7.045260047911796,
+  "api_cost_usd": 2.3523,
+  "agent_runs": 28,
   "peak_equity": 10052.540725624083,
   "halted": false,
   "halt_reason": null,
