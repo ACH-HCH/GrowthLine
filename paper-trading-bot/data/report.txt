@@ -1,31 +1,31 @@
 ================================================================
   REPORT SIMULAZIONE PAPER TRADING
 ================================================================
-Periodo: dal 2026-11-11 al 2026-12-29T02:36+00:00 (47 giorni, 28 giorni di borsa osservati)
+Periodo: dal 2026-11-11 al 2026-12-29T17:14+00:00 (48 giorni, 29 giorni di borsa osservati)
 Capitale iniziale: 10,000.00 USD
 
                                              BOT   BENCHMARK SPY
-Valore attuale                          9,489.38        9,716.18
-Rendimento lordo                          -5.11%          -2.84%
-Rendimento dopo costi API                 -5.13%          -2.84%
-Netto stimato se liquidassi oggi          -5.13%          -2.84%
+Valore attuale                          9,479.22        9,681.34
+Rendimento lordo                          -5.21%          -3.19%
+Rendimento dopo costi API                 -5.23%          -3.19%
+Netto stimato se liquidassi oggi          -5.23%          -3.19%
 Max drawdown                              -7.43%          -8.96%
-Volatilità annualizzata                    8.16%          21.44%
-Sharpe (rf = 0)                            -4.31           -0.76
+Volatilità annualizzata                    8.15%          21.45%
+Sharpe (rf = 0)                            -4.40           -0.87
 
 Costi del bot
-  Commissioni pagate:       19.00 USD
-  Slippage stimato:         7.05 USD
-  Costo API Claude:         2.35 USD in 28 esecuzioni
+  Commissioni pagate:       20.00 USD
+  Slippage stimato:         7.41 USD
+  Costo API Claude:         2.47 USD in 29 esecuzioni
 
 Operatività
-  Operazioni totali:        19  (vendite chiuse: 5, in guadagno: 0%)
+  Operazioni totali:        20  (vendite chiuse: 5, in guadagno: 0%)
   P&L realizzato:           -530.00 USD
-  Turnover:                 141% del capitale iniziale
+  Turnover:                 148% del capitale iniziale
 
 ----------------------------------------------------------------
 Valutazione
-  Troppo presto per giudicare: 28 giorni di borsa su un minimo consigliato di 60 (meglio 6-12 mesi). Qualunque differenza ora è soprattutto fortuna.
-  Differenza netta bot vs benchmark: -2.29 punti percentuali (a favore del benchmark).
+  Troppo presto per giudicare: 29 giorni di borsa su un minimo consigliato di 60 (meglio 6-12 mesi). Qualunque differenza ora è soprattutto fortuna.
+  Differenza netta bot vs benchmark: -2.05 punti percentuali (a favore del benchmark).
   Stima fiscale semplificata (aliquota unica sul guadagno complessivo): chiedi conferma a un commercialista.
 ================================================================
