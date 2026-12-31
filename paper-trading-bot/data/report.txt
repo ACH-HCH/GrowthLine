@@ -1,11 +1,11 @@
 ================================================================
   REPORT SIMULAZIONE PAPER TRADING
 ================================================================
-Periodo: dal 2026-11-11 al 2026-12-31T21:05+00:00 (50 giorni, 31 giorni di borsa osservati)
+Periodo: dal 2026-11-11 al 2026-12-31T22:04+00:00 (50 giorni, 31 giorni di borsa osservati)
 Capitale iniziale: 10,000.00 USD
 
                                              BOT   BENCHMARK SPY
-Valore attuale                          9,374.00        9,513.90
+Valore attuale                          9,373.59        9,513.90
 Rendimento lordo                          -6.26%          -4.86%
 Rendimento dopo costi API                 -6.29%          -4.86%
 Netto stimato se liquidassi oggi          -6.29%          -4.86%
