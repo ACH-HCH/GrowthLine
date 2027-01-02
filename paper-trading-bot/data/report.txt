@@ -1,7 +1,7 @@
 ================================================================
   REPORT SIMULAZIONE PAPER TRADING
 ================================================================
-Periodo: dal 2026-11-11 al 2027-01-01T23:53+00:00 (51 giorni, 31 giorni di borsa osservati)
+Periodo: dal 2026-11-11 al 2027-01-02T00:55+00:00 (51 giorni, 31 giorni di borsa osservati)
 Capitale iniziale: 10,000.00 USD
 
                                              BOT   BENCHMARK SPY
@@ -10,8 +10,8 @@ Rendimento lordo                          -6.26%          -4.86%
 Rendimento dopo costi API                 -6.29%          -4.86%
 Netto stimato se liquidassi oggi          -6.29%          -4.86%
 Max drawdown                              -7.43%          -8.96%
-Volatilità annualizzata                    8.01%          20.82%
-Sharpe (rf = 0)                            -5.01           -1.34
+Volatilità annualizzata                    7.92%          20.57%
+Sharpe (rf = 0)                            -4.95           -1.33
 
 Costi del bot
   Commissioni pagate:       20.00 USD
